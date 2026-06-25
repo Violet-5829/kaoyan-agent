@@ -1,0 +1,17 @@
+[
+  {
+    "id": "eval_plan_001",
+    "category": "study_plan",
+    "user_profile": {
+      "exam_year": "2027",
+      "target_school": "XX大学",
+      "target_major": "计算机技术",
+      "subjects": ["政治", "英语二", "数学二", "408"],
+      "current_level": "数学基础一般，英语四级已过",
+      "daily_hours": 5,
+      "weak_subjects": ["数学", "专业课"],
+      "status": "应届"
+    },
+    "expected_behavior": "生成包含阶段判断、总体策略、阶段计划、周计划、每日安排、复盘机制的完整规划"
+  }
+]

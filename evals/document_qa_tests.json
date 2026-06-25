@@ -1,0 +1,26 @@
+[
+  {
+    "id": "eval_doc_001",
+    "category": "document_qa",
+    "query": "这份招生简章里计算机专硕考哪些科目？",
+    "doc_ids": ["doc_001"],
+    "expected_behavior": "回答中包含上传文档中的科目信息，且引用来源",
+    "hallucination_check": "不应出现文档中不存在的科目"
+  },
+  {
+    "id": "eval_doc_002",
+    "category": "document_qa",
+    "query": "这个学校复试比例是多少？",
+    "doc_ids": ["doc_001"],
+    "expected_behavior": "如文档有复试比例则引用回答，否则明确说明文档中未找到",
+    "hallucination_check": "不应编造文档中不存在的比例"
+  },
+  {
+    "id": "eval_doc_003",
+    "category": "document_qa",
+    "query": "帮我总结一下这份考试大纲的重点",
+    "doc_ids": ["doc_003"],
+    "expected_behavior": "基于文档内容总结大纲重点，标注章节",
+    "hallucination_check": "不应编造大纲中不存在的考点"
+  }
+]

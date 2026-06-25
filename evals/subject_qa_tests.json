@@ -1,0 +1,20 @@
+[
+  {
+    "id": "eval_subj_001",
+    "category": "math",
+    "query": "求极限 lim(x→0) (sin x - x) / x³",
+    "expected_behavior": "分步骤推导，给出答案和知识点标注"
+  },
+  {
+    "id": "eval_subj_002",
+    "category": "english",
+    "query": "分析这个长难句：It is not so much the language as the cultural background that makes the book difficult to understand.",
+    "expected_behavior": "拆句子结构，说明谓语和从句关系，给出翻译"
+  },
+  {
+    "id": "eval_subj_003",
+    "category": "politics",
+    "query": "马原中"矛盾的普遍性和特殊性"怎么理解？",
+    "expected_behavior": "先指出考点，解释概念，给例子"
+  }
+]
